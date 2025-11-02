@@ -1,0 +1,15 @@
+[Binary placeholder - users should replace with their actual CV file]
+
+This is a placeholder for the CV/Resume PDF file. 
+
+To add your actual CV:
+1. Place your resume.pdf file in the public/cv/ directory
+2. The file will be automatically served and downloadable
+
+You can create your CV using:
+- Google Docs (export as PDF)
+- Microsoft Word (save as PDF)
+- Figma (export as PDF)
+- Any other document editor
+
+Make sure to replace "Your Name" in the portfolio components with your actual name.
